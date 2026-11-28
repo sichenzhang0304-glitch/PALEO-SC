@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use PALEO-SC in your research, please cite the accompanying manuscript."
+type: software
+title: "PALEO-SC: Probabilistic Source Identification of Isomer-Resolved and Co-Eluting brGDGTs and Its Paleoenvironmental Applications"
+authors:
+  - family-names: "Zhang"
+    given-names: "Sicheng"
+    affiliation: "School of Earth Sciences and Resources, Chang'an University, Xi'an, China"
+  - family-names: "Chen"
+    given-names: "Yuli"
+    affiliation: "School of Computer Science, Shaanxi Normal University, Xi'an, China"
+  - family-names: "Li"
+    given-names: "Xiangchuan"
+    affiliation: "School of Earth Sciences and Resources, Chang'an University, Xi'an, China"
+version: "1.0.0"
+date-released: "2026-11-27"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "PALEO-SC: Probabilistic Source Identification of Isomer-Resolved and Co-Eluting brGDGTs and Its Paleoenvironmental Applications"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Sicheng"
+    - family-names: "Chen"
+      given-names: "Yuli"
+    - family-names: "Li"
+      given-names: "Xiangchuan"
+  year: 2026
