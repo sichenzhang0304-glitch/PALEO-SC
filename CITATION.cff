@@ -15,6 +15,7 @@ authors:
 version: "1.0.0"
 date-released: "2026-11-27"
 license: MIT
+repository-code: "https://github.com/sichenzhang0304-glitch/PALEO-SC"
 preferred-citation:
   type: unpublished
   title: "PALEO-SC: Probabilistic Source Identification of Isomer-Resolved and Co-Eluting brGDGTs and Its Paleoenvironmental Applications"
