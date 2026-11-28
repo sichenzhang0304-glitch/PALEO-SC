@@ -1,0 +1,26 @@
+{
+  "route": "nine",
+  "columns": [
+    "native9_br_Ia",
+    "native9_br_Ib",
+    "native9_br_Ic",
+    "native9_br_IIa_total",
+    "native9_br_IIb_total",
+    "native9_br_IIc_total",
+    "native9_br_IIIa_total",
+    "native9_br_IIIb_total",
+    "native9_br_IIIc_total"
+  ],
+  "replacement": [
+    0.035,
+    0.0005005005005005,
+    0.00016151441351705,
+    0.00988779262637255,
+    0.0005996102533353,
+    3.30318059589378e-05,
+    0.001,
+    5.477637446132718e-06,
+    7.44727976909475e-06
+  ],
+  "index_median": null
+}

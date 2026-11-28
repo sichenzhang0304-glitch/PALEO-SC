@@ -1,0 +1,56 @@
+[
+  {
+    "repeat": "R1",
+    "route": "fifteen",
+    "path": "repeat_1_fifteen_components.npz",
+    "development_n": 5535,
+    "evaluation_n": 1385,
+    "features": 24,
+    "fit_seed": 2120042
+  },
+  {
+    "repeat": "R1",
+    "route": "nine",
+    "path": "repeat_1_nine_components.npz",
+    "development_n": 1199,
+    "evaluation_n": 259,
+    "features": 9,
+    "fit_seed": 2160042
+  },
+  {
+    "repeat": "R2",
+    "route": "fifteen",
+    "path": "repeat_2_fifteen_components.npz",
+    "development_n": 5535,
+    "evaluation_n": 1385,
+    "features": 24,
+    "fit_seed": 2120052
+  },
+  {
+    "repeat": "R2",
+    "route": "nine",
+    "path": "repeat_2_nine_components.npz",
+    "development_n": 1199,
+    "evaluation_n": 259,
+    "features": 9,
+    "fit_seed": 2160052
+  },
+  {
+    "repeat": "R3",
+    "route": "fifteen",
+    "path": "repeat_3_fifteen_components.npz",
+    "development_n": 5535,
+    "evaluation_n": 1385,
+    "features": 24,
+    "fit_seed": 2120062
+  },
+  {
+    "repeat": "R3",
+    "route": "nine",
+    "path": "repeat_3_nine_components.npz",
+    "development_n": 1199,
+    "evaluation_n": 259,
+    "features": 9,
+    "fit_seed": 2160062
+  }
+]
